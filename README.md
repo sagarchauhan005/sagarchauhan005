@@ -1,9 +1,19 @@
-![screencapture-sagarchauhan005-github-io-2025-01-18-21_30_10](https://github.com/user-attachments/assets/2096bc78-b837-4400-971f-f115d61a4d97)
-
-<!--![Screenshot from 2023-12-17 19-35-37](https://github.com/sagarchauhan005/sagarchauhan005/assets/7292512/dfce3241-6f40-4f49-98ed-5ddd8bdad19f)
-
-
 ### Hi there, I am Sagar!
+
+At Greenhonchos, I head a strong 50+ member team across Shopify, Magento, KartmaX, and Product pods consisting of a strong mix of Front-end, Back-end, Mobile App, Project Managers, Product Managers, QA/QC, and DevOps resources.
+
+From a College Startup to Assistant Vice-President - Tech and Product, my journey has been all about building products and solutions, completely hands-on, from scratch with small bootstrapped teams to growing them into full-fledged divisions of their own and achieving enterprise scale to deliver strong business outcomes to clients and ourselves.
+
+I lead this team with 8 direct reportees across different divisions, which helps me run a strong independent business unit, clocking $$$M, spread across medium to large enterprise clients in India and GCC.
+
+If you are looking for a well-rounded Tech and Product Leader, ping me at https://bit.ly/lets-connect-quickly
+
+If you wish to know more about my journey in detail, visit https://bit.ly/about-my-journey
+
+<!--![screencapture-sagarchauhan005-github-io-2025-01-18-21_30_10](https://github.com/user-attachments/assets/2096bc78-b837-4400-971f-f115d61a4d97)
+
+![Screenshot from 2023-12-17 19-35-37](https://github.com/sagarchauhan005/sagarchauhan005/assets/7292512/dfce3241-6f40-4f49-98ed-5ddd8bdad19f)
+
 --- 
 
 [![My Hustle](https://i.imgur.com/RSwYOUh.png)](https://sagarchauhan005.github.io/)
